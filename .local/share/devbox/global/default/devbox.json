@@ -3,7 +3,7 @@
   "packages": [
     "awscli2@2.36.31",
     "fish@4.9.3",
-    "fluxcd@2.10.0",
+    "fluxcd@2.10.1",
     "fzf@0.75.0",
     "gnupg@2.4.9",
     "helmfile@1.8.0",
