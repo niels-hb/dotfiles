@@ -23,7 +23,7 @@
     "sops@3.13.3",
     "starship@1.27.0",
     "talosctl@1.14.7",
-    "terraform@1.17.2",
+    "terraform@1.17.3",
     "tmux@3.5",
     "tree-sitter@0.27.1",
     "watch@4.0.7"
