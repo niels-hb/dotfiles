@@ -1,6 +1,6 @@
 .git
 .gitignore
 .devbox
-devbox.json
-devbox.lock
+^devbox\.json$
+^devbox\.lock$
 renovate.json
