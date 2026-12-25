@@ -17,7 +17,7 @@
     "kubernetes-helmPlugins.helm-diff@3.15.14",
     "kubernetes-helmPlugins.helm-secrets@4.7.6",
     "neovim@0.13.0",
-    "opencode@2.4.5",
+    "opencode@2.6.7",
     "ripgrep@16.0.0",
     "sops@3.13.3",
     "starship@1.27.0",
