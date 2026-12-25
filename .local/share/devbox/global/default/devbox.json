@@ -20,7 +20,7 @@
     "opencode@2.6.7",
     "ripgrep@16.0.0",
     "sops@3.13.3",
-    "starship@1.27.0",
+    "starship@1.28.1",
     "talosctl@1.14.8",
     "terraform@1.17.3",
     "tmux@3.5",
